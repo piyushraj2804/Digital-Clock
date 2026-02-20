@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+/* Animated Gradient Background */
+body {
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #6a11cb, #2575fc);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.clock-card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 50px 70px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+}
+
+#time {
+    font-size: 70px;
+    letter-spacing: 4px;
+    margin: 10px 0;
+    text-shadow: 0 0 20px rgba(255,255,255,0.7);
+}
+
+#date {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+#day {
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    #time {
+        font-size: 45px;
+    }
+}
