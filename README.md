@@ -14,8 +14,9 @@ A modern digital clock built using HTML, CSS, and JavaScript.
 - CSS3
 - JavaScript (Vanilla JS)
 
-## 📸 Preview
-(Add screenshot here)
+## 📸 Project Preview
 
-## 🚀 Live Demo
-(Add GitHub Pages link here)
+<p align="center">
+  <img src="digi_clk.png" width="700"/>
+</p>
+
